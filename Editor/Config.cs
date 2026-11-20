@@ -6,9 +6,8 @@ namespace Smidgenomics.Unity.QBuild.Editor
 	{
 		public static class CreateAssetMenu
 		{
-			public const string
-			BUILD_PROFILE = _PREFIX + "Profile";
-			private const string _PREFIX = "QBuild/";
+			public const string BUILD_PROFILE = _PREFIX + "Build Profile";
+			private const string _PREFIX = "Quick Build/";
 		}
 	}
 }
